@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+    <link rel="shortcut icon" href="../favicon.jpg" type="image/x-icon">
+
+    <!-- Water.CSS Theme -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/light.css">
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body, {
+          delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$', right: '$', display: false},
+              {left: '\\(', right: '\\)', display: false},
+              {left: '\\[', right: '\\]', display: true}
+          ],
+          throwOnError : false
+        });">
+        </script>
+</head>
+
+<body>
+
+    <h1>General Strategy for Finding Examples</h1>
+    <hr>
+    <p>When you need to construct a sequence (or double sequence) with specific properties, it helps to start with
+        simple building blocks:</p>
+    <ul>
+        <li>Basic convergent sequences: $1/n, 1/n^2$, etc.</li>
+        <li>Oscillatory sequences: $(-1)^n, \sin{n}, \cos{n}$.</li>
+        <li>Combinations: products, sums, or piecewise definitions.</li>
+    </ul>
+    <p>For double sequences, you often want to control behavior along rows and columns separately. Think about:</p>
+    <ul>
+        <li>If you want the double limit to exist, you need the values to become small when both indices are large. So a
+            factor like $1 / \min(m, n)$ or $1 / (m + n)$ works.</li>
+        <li>To make the row limits (for fixed $m$) fail, you need the dependence on $n$ to not decay to zero. That means
+            the factor involving $n$ should be something that oscillates without decaying, like $(-1)^n$ or $\sin{n}$.
+            But then to keep the double limit, small, you multiply by something that decays with $m$ (like $1 / m$) so
+            that when both are large, the product is small. However, that would make the column limits (for fixed $n$)
+            decay for $m$, so they would exist. To make both row and column limits fail, you need the factor to depend
+            on both variables in such a way that for fixed $m$, the $n$-dependence does not decay, and for fixed $n$,
+            the $m$-dependence does not decay. That suggests using a denominator that is symmetric but does not decay
+            when one variable is fixed, like $\min(m, n)$ or $\max(m, n)$ ? Actually, $\min(m, n)$ works because for
+            fixed $m$, when $n$ is large, $\min(m, n) = m$ constant, so the factor $1/m$ is constant; for fixed $n$,
+            when $m$ is large, $\min(m, n ) = n$ constant. So $1 / \min(m, n)$ gives constant amplitude in the other
+            variable. Then multiply by an oscillatory factor like $(-1)^{m + n}$ or $\sin{m} \sin{n}$ to get the
+            non-convergence.</li>
+    </ul>
+    <p><strong>Another approach</strong>: use a piecewise definition. For example, let $a_{mn} = 1$ if $m$ and $n$ are
+        both even, and $0$ otherwise? That wouldn&#39;t give a double limit. But you can adjust.</p>
+    <p>The key is to experiment with simple forms and check the properties. If one attempt fails, tweak it.</p>
+    <hr>
+    <h2>Example Double-Sequence</h2>
+    <p>$$a_{mn} = \frac{\sin{m} \sin{n}}{\min(m, n)}.$$</p>
+
+
+
+</body>
+
+</html>
