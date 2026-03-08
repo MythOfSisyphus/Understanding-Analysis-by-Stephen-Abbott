@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "quiz_1.md",
+                "file": "2026-03-07.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "quiz_1"
+              "title": "2026-03-07"
             }
           }
         ]
@@ -78,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 267.5
+    "width": 267.5,
+    "collapsed": true
   },
   "right": {
     "id": "612ef8b7d9311a79",
@@ -185,10 +186,15 @@
   },
   "active": "972a47e52ca6a051",
   "lastOpenFiles": [
+    "chapters/ch3_basic_topology/to_revise.md",
+    "2026-03-07.md",
+    "chapters/ch2_sequences_and_series/2.3_limit_theorems.md",
+    "chapters/ch3_basic_topology",
+    "chapters/ch2_sequences_and_series/2.4_first_look_at_infinite_series.md",
+    "chapters/ch2_sequences_and_series/2.5_subseqs_and_bw_theorem.md",
+    "exploring/further_examples.md",
     "Untitled.md",
     "quiz_1.md",
-    "chapters/ch2_sequences_and_series/2.4_first_look_at_infinite_series.md",
-    "chapters/ch2_sequences_and_series/2.3_limit_theorems.md",
     "exploring/strategy_for_finding_examples.md",
     "On P2 from ISI MStat PSB 24.md",
     "chapters/ch1_real_numbers/1.3_axiom_of_completeness.md",
@@ -210,13 +216,11 @@
     "Blogroll.md",
     "exploring/test.html",
     "exploring/existence_of_square_roots.html",
-    "error log/Reflection On Engaging With HW1.md",
     "error log",
     "assignments/hw8.pdf",
     "assignments/hw8.pdf.crdownload",
     "assignments/hw7.pdf",
     "assignments/hw7.pdf.crdownload",
-    "assignments/hw6.pdf",
-    "assignments/hw6.pdf.crdownload"
+    "assignments/hw6.pdf"
   ]
 }
